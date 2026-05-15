@@ -1,0 +1,14 @@
+@{
+    ViewBag.Title = "Cadastro de cidade";
+    var cidades = (List<DemoMVC.Models.CidadeViewModel>)ViewBag.Cidades;
+}
+@section titulo {
+    <span>Cadastro de Cidade</span>
+}
+@Html.ActionLink("Nova Cidade", "cadastrar", "Cidade")
+<p>@TempData["mensagem"]</p>
+<h2>Listar cidades</h2>
+
+<div id="lista-cidades">
+    @Html.Partial("_ListaDeCidades", cidades)
+</div>

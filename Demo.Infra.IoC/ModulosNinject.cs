@@ -16,6 +16,7 @@ namespace Demo.Infra.IoC
             Bind<IServicoDeAplicacaoDeProduto>().To<ServicoDeAplicacaoDeProduto>();
             Bind<IServicoDeAplicacaoDeCliente>().To<ServicoDeAplicacaoDeCliente>();
             Bind<IServicoDeAplicacaoDaTransportadora>().To<ServicoDeAplicacaoDaTransportadora>();
+            Bind<IServicoDeAplicacaoDeCidade>().To<ServicoDeAplicacaoDeCidade>();
         }
     }
 
@@ -37,6 +38,7 @@ namespace Demo.Infra.IoC
             Bind<IRepositorioDeRepresentante>().To<RepositorioDeRepresentante>();
             Bind<IRepositorioDeTransportadora>().To<RepositorioDeTransportadora>();
             Bind<IRepositorioDeVenda>().To<RepositorioDeVenda>();
+            Bind<IRepositorioDeCidade>().To<RepositorioDeCidade>();
         }
     }
 
